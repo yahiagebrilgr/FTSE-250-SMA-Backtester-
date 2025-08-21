@@ -1,4 +1,4 @@
-PROJECT: Backtesting a Dual Moving Average Crossover Strategy on FTSE 250 Stocks
+Title of this project: Backtesting a Dual Moving Average Crossover Strategy on FTSE 250 Stocks
 
 Aim:
 The aim of this project is to build and critically evaluate a quantitative trading strategy from scratch. It applies some of the data handling and model validation techniques I learned from recent data science courses, like the Kaggle Intermediate Machine Learning module, to a real-world financial problem.
